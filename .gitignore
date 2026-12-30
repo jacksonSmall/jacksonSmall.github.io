@@ -22,3 +22,4 @@ package-lock.json
 # Local files that should never be served
 .DS_Store
 .remember/
+Claude outputs/
