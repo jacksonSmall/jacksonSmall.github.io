@@ -112,7 +112,7 @@ article li + li { margin-top: 6px; }
 .paper + .paper { margin-top: 32px; }
 .paper > * { margin-top: 0; }
 .paper img { width: 100%; }
-.paper p { margin-top: 6px; }
+.paper p, .paper ul { margin-top: 6px; }
 .links a { margin-right: 18px; }
 
 footer { margin-top: 48px; font-size: 16px; color: var(--muted); }
